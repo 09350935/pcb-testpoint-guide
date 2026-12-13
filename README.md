@@ -29,3 +29,5 @@ Agent 入口见 [SKILL.md](SKILL.md)。工作目录切到本仓库后，可把�
 | 直接读取嘉立创原生工程 | 本参赛包接收已核对的板图和几何，原生工程自动提取尚未完成验证 | 待验证 |
 
 仓库只包含原创示意数据、参赛说明和自有脚本。
+
+[Codex 模型运行记录](MODEL-VERIFICATION.md) · [项目演示](https://09350935.github.io/pcb-testpoint-guide/)
